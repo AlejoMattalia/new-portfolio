@@ -80,7 +80,7 @@ export const Info = () => {
         />
 
         <Icon
-          redirect="https://www.instagram.com/alejomattalia/"
+          redirect="https://www.instagram.com/alejomattalia.dev/"
           icon={<InstagramIcon color="currentColor" width="24px" height="24px" />}
           title="Instagram"
         />

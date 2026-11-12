@@ -22,7 +22,7 @@ export const ContainerFour = () => {
         />
 
         <Icon
-          redirect="https://www.instagram.com/alejomattalia/"
+          redirect="https://www.instagram.com/alejomattalia.dev/"
           icon={<InstagramIcon color="#cccccc" width="40px" height="40px" />}
           title="Instagram"
         />

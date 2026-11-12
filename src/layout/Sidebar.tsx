@@ -51,11 +51,11 @@ export const Sidebar = () => {
 
       <div className="group flex items-center gap-4 relative cursor-pointer">
         <Icon
-          redirect="https://www.instagram.com/alejomattalia/"
+          redirect="https://www.instagram.com/alejomattalia.dev/"
           icon={<InstagramIcon color="currentColor" width="20px" height="20px" />}
         />
         <span className="opacity-0 -translate-x-4 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-300 text-subtle text-sm font-medium whitespace-nowrap absolute left-14 pointer-events-none">
-          @alejomattalia
+          @alejomattalia.dev
         </span>
       </div>
 
