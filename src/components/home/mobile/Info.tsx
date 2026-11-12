@@ -26,8 +26,11 @@ export const Info = () => {
       </h1>
 
       <h2 className="text-subtle text-xl font-bold mt-1 transition-colors">
-        {t("home.title.twoLetter")} {t("home.title.three") || "FULLSTACK DEVELOPER"}
+        {t("home.founder_title")}
       </h2>
+      <p className="text-muted text-base mt-2">
+        {t("home.title.twoLetter")} {t("home.title.three") || "FULLSTACK DEVELOPER"}
+      </p>
 
       <div className="text-muted text-sm mt-5 space-y-4 transition-colors">
         <p>{t("home.subtitle1")}</p>

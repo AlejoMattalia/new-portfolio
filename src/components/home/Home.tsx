@@ -30,8 +30,11 @@ export const Home = () => {
             ALEJO <span className="text-muted">MATTALIA</span>
           </h1>
           <h2 className="text-subtle text-xl md:text-2xl font-medium mt-4 tracking-wide transition-colors">
-            {t("home.title.twoLetter")} {t("home.title.three") || "FULLSTACK DEVELOPER"}
+            {t("home.founder_title")}
           </h2>
+          <p className="text-muted text-lg mt-2 transition-colors">
+            {t("home.title.twoLetter")} {t("home.title.three") || "FULLSTACK DEVELOPER"}
+          </p>
         </div>
 
         <p className="text-muted text-base md:text-lg mt-6 leading-relaxed max-w-[550px] transition-colors">
@@ -48,8 +51,13 @@ export const Home = () => {
 
         <div className="flex flex-wrap gap-4 mt-8">
           <CustomButtom
-            title={t("home.buttons.view_cv")}
+            title={t("home.buttons.ventures")}
             variant="contained"
+            handleClick={() => document.getElementById("argoyard")?.scrollIntoView({ behavior: "smooth" })}
+          />
+          <CustomButtom
+            title={t("home.buttons.view_cv")}
+            variant="outlined"
             handleClick={() => navigate("/cv")}
           />
           <CustomButtom

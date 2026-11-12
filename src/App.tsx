@@ -18,6 +18,7 @@ import { NotFound } from "./components/common/NotFound";
 import { ThemeContextProvider, useThemeContext } from "./context/ThemeContext";
 import { useMemo } from "react";
 import { CV } from "./components/cv/CV";
+import { Ventures } from "./components/ventures/Ventures";
 
 const AppContent = () => {
   const { mode } = useThemeContext();
@@ -38,6 +39,7 @@ const AppContent = () => {
               <Layout />
               <Home />
               <section className="w-full flex flex-col items-center justify-center space-y-20 lg:space-y-40">
+                <Ventures />
                 <Timeline />
                 <Services />
                 <Stats />

@@ -55,8 +55,9 @@ export const Navbar = () => {
             AM<span className="text-muted">.</span>
           </div>
 
-          <div className="flex items-center gap-12">
-            <nav className="flex items-center gap-8">
+          <div className="flex items-center gap-5">
+            <nav className="flex items-center gap-4">
+              <RedirectText text={t("navbar.ventures")} redirect="argoyard" />
               <RedirectText text={t("navbar.timeline")} redirect="timeline" />
               <RedirectText text={t("navbar.services")} redirect="services" />
               <RedirectText text={t("navbar.technologies")} redirect="technologies" />
@@ -136,9 +137,10 @@ export const Navbar = () => {
               animate={{ opacity: 1, backdropFilter: "blur(16px)" }}
               exit={{ opacity: 0, backdropFilter: "blur(0px)" }}
               transition={{ duration: 0.3 }}
-              className="fixed inset-0 min-h-screen bg-background/95 z-40 flex flex-col pt-24 px-6"
+              className="fixed inset-0 overflow-y-auto bg-background/95 z-40 flex flex-col pt-20 pb-8 px-6"
             >
-              <nav className="flex flex-col items-center gap-6 mt-8">
+              <nav className="flex flex-col items-center gap-5 mt-4">
+                <RedirectText text={t("navbar.ventures")} redirect="argoyard" setOpenMenu={setOpenMenu} />
                 <RedirectText text={t("navbar.timeline")} redirect="timeline" setOpenMenu={setOpenMenu} />
                 <RedirectText text={t("navbar.services")} redirect="services" setOpenMenu={setOpenMenu} />
 

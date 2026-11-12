@@ -56,7 +56,11 @@ export const Primary = () => {
               key={index}
               className="flex items-center gap-4 bg-white dark:bg-zinc-800/20 p-4 rounded-2xl border border-border w-full shrink-0 transition-all hover:bg-zinc-50 dark:hover:bg-zinc-700/30 shadow-sm"
             >
-              <img src={tech.image} alt={tech.title} className="w-10 h-10 object-contain" />
+              <img
+                src={tech.image}
+                alt={tech.title}
+                className={`w-10 h-10 object-contain ${tech.title === "AWS" ? "bg-white rounded-lg p-1" : ""}`}
+              />
               <span className="text-lg font-semibold text-foreground transition-colors">{tech.title}</span>
             </motion.div>
           ))}

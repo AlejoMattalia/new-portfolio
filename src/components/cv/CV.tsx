@@ -11,6 +11,7 @@ import { WhatsappIcon } from "@/assets/icons/WhatsappIcon";
 import { LinkedinIcon } from "@/assets/icons/LinkedinIcon";
 import { GithubIcon } from "@/assets/icons/GithubIcon";
 import { LinkIcon } from "@/assets/icons/LinkIcon";
+import { VentureCards } from "../ventures/Ventures";
 
 export const CV = () => {
   const { t } = useCustomTranslation();
@@ -73,6 +74,9 @@ export const CV = () => {
               Alejo <span className="text-muted">Mattalia</span>
             </h1>
             <p className="text-subtle text-lg md:text-xl font-medium mt-1 tracking-wide transition-colors">
+              {t("home.founder_title")}
+            </p>
+            <p className="text-muted text-base mt-1">
               {t("home.title.twoLetter")} {t("home.title.three") || "FULLSTACK DEVELOPER"}
             </p>
             <span className="inline-flex items-center gap-2 mt-3 px-3 py-1 rounded-full text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 text-muted w-fit border border-border">
@@ -94,6 +98,11 @@ export const CV = () => {
           />
         </div>
       </motion.header>
+
+      <section aria-labelledby="cv-ventures-title" className="mt-12">
+        <h2 id="cv-ventures-title" className="text-2xl font-bold text-foreground mb-6">{t("cv_page.ventures")}</h2>
+        <VentureCards />
+      </section>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 mt-12">
         {/* LEFT & CENTER COLUMNS: PROFILE & EXPERIENCE */}

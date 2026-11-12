@@ -49,6 +49,13 @@ export const Experience = () => {
         <p className="text-muted mt-4 max-w-[600px] mx-auto transition-colors">{t("experience_section.subtitle")}</p>
       </motion.div>
 
+      <article className="mb-12 rounded-3xl border border-border bg-white/40 dark:bg-zinc-900/20 p-6 md:p-8">
+        <p className="text-sm text-muted mb-2">{t("common.present")}</p>
+        <h3 className="text-2xl font-bold text-foreground">{t("home.founder_title")}</h3>
+        <p className="text-muted leading-relaxed mt-3">{t("ventures.founder_description")}</p>
+        <a href="#argoyard" className="inline-block mt-4 font-semibold text-foreground underline underline-offset-4">{t("home.buttons.ventures")}</a>
+      </article>
+
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
         {/* UNDER DEPENDENCY SECTION */}
         <motion.div

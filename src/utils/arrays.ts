@@ -12,6 +12,7 @@ import github from "@/assets/images/github.webp";
 import docker from "@/assets/images/docker.webp";
 import firebase from "@/assets/images/firebase.webp";
 import postman from "@/assets/images/postman.webp";
+import aws from "@/assets/images/aws.svg";
 
 // We use full-color devicon links for the ones that were dark or missing
 const reactColor =
@@ -30,8 +31,6 @@ const nodeColor =
   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg";
 const nestColor =
   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg";
-const awsColor =
-  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg";
 
 export const arrayFrontend: ImageTooltipProps[] = [
   { title: "React", image: reactColor },
@@ -53,7 +52,7 @@ export const arrayBackend: ImageTooltipProps[] = [
 ];
 
 export const arrayInfra: ImageTooltipProps[] = [
-  { title: "AWS", image: awsColor },
+  { title: "AWS", image: aws },
   { title: "Docker", image: docker },
   { title: "MySQL", image: mysql },
   { title: "PostgreSQL", image: postgresql },

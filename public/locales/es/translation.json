@@ -25,7 +25,8 @@
     "certifications": "CERTS",
     "timeline": "HISTORIA",
     "contact": "CONT",
-    "cv": "CV"
+    "cv": "CV",
+    "ventures": "ARGOYARD"
   },
   "home": {
     "title": {
@@ -35,13 +36,14 @@
       "two": "TACK",
       "three": "DEVELOPER"
     },
-    "subtitle1": "Desarrollador fullstack: construyo aplicaciones web y móviles, sistemas de gestión y automatizaciones con IA. Trabajo con React, Next.js, React Native, Node.js, Laravel y Python, desde la interfaz hasta las integraciones y el despliegue.",
-    "subtitle2": "Mis proyectos abarcan comercio electrónico, sistemas de gestión y automatizaciones para negocios locales. Entre ellos: Marani Automotores, Corral Plagas, Gildo Regionales y los sistemas Vannay y Sporting.",
+    "subtitle1": "Soy founder de Argoyard, una software factory enfocada en software a medida, productos digitales y automatización. También soy desarrollador fullstack: construyo aplicaciones web y móviles, desde la interfaz hasta las integraciones y el despliegue.",
+    "subtitle2": "Desde Argoyard desarrollo productos como Cuenti, un asistente para conectar presupuestos, contratos y facturación por ARCA desde WhatsApp. Además, trabajo en soluciones para negocios como Marani Automotores, Corral Plagas, Gildo Regionales y los sistemas Vannay y Sporting.",
     "subtitle3": "Me interesa conectar el software con necesidades concretas: simplificar una operación, acercar un servicio o hacer una herramienta más accesible. Combino desarrollo de producto, integración de APIs y una comunicación directa durante todo el proceso.",
     "buttons": {
       "download": "Descargar CV",
       "contact": "Contáctame",
-      "view_cv": "Ver CV Online"
+      "view_cv": "Ver CV Online",
+      "ventures": "Argoyard y Cuenti"
     },
     "stats": {
       "experience": {
@@ -54,7 +56,8 @@
       "platforms": {
         "label": "desarrollo de productos"
       }
-    }
+    },
+    "founder_title": "Founder de Argoyard"
   },
   "technologies_section": {
     "title": "Tecnologías",
@@ -76,7 +79,7 @@
   },
   "projects_section": {
     "title": "Proyectos",
-    "subtitle": "Sitios web, sistemas de gestión y automatizaciones para negocios reales.",
+    "subtitle": "Productos propios desde Argoyard y soluciones a medida para negocios. Conocé Cuenti en la sección Argoyard y explorá otros proyectos aquí.",
     "filter_all": "Todos",
     "filter_by": "Filtrar por",
     "categories": {
@@ -89,7 +92,7 @@
   },
   "services_section": {
     "title": "Servicios",
-    "subtitle": "Lo que puedo construir para vos — desde la idea hasta producción.",
+    "subtitle": "Desarrollo fullstack y soluciones a medida desde Argoyard: productos web, aplicaciones móviles, integraciones y automatización.",
     "web_dev": {
       "title": "Sitios y aplicaciones web",
       "description": "Sitios corporativos, catálogos y aplicaciones a medida con React, Next.js, Astro, Vue y Laravel. Interfaces adaptadas a móviles y conectadas con las herramientas de cada negocio."
@@ -117,7 +120,7 @@
   },
   "contact_section": {
     "title": "Ponte en Contacto",
-    "subtitle": "Contame qué necesitás resolver: un sitio web, una aplicación, un sistema de gestión o una automatización. Podemos conversar sobre el alcance y los próximos pasos.",
+    "subtitle": "¿Querés construir con Argoyard, conocer Cuenti o conversar sobre un proyecto? Contame qué necesitás.",
     "name": "Nombre",
     "email": "Correo electrónico",
     "phone": "Teléfono",
@@ -166,8 +169,8 @@
       "description": "Trabajé con MDAbroad construyendo plataformas transaccionales utilizadas en múltiples países con integraciones complejas de pasarelas de pago."
     },
     "now": {
-      "title": "Web, móvil y automatización",
-      "description": "Desarrollo de aplicaciones web y móviles, sistemas de gestión y automatizaciones con IA. Mi trabajo más reciente en el portfolio incluye el catálogo y el asistente de Marani Automotores."
+      "title": "Founder de Argoyard · Cuenti",
+      "description": "Impulso Argoyard como software factory y desarrollo productos como Cuenti, que conecta presupuestos, contratos y facturación por ARCA desde WhatsApp para negocios en Argentina."
     }
   },
   "experience": {
@@ -312,6 +315,27 @@
     "website": "alejomattalia.com",
     "github": "AlejoMattalia",
     "linkedin": "alejo-mattalia",
-    "projects": "Proyectos seleccionados"
+    "projects": "Proyectos seleccionados",
+    "ventures": "Founder y productos propios"
+  },
+  "ventures": {
+    "eyebrow": "Founder · Software · Producto",
+    "title": "Argoyard y los productos que construimos",
+    "subtitle": "Mi trabajo como founder une el desarrollo de software a medida con la creación de productos propios. Cuenti es parte de ese recorrido.",
+    "company_label": "Software factory",
+    "role": "Founder de Argoyard",
+    "company_description": "Software a medida, plataformas web, automatización e integraciones. En Argoyard partimos de una necesidad concreta y acompañamos cada proyecto desde la definición hasta su puesta en marcha.",
+    "founder_description": "Como founder de Argoyard, participo en la definición y el desarrollo de soluciones digitales y productos propios como Cuenti, combinando visión de producto y desarrollo fullstack.",
+    "company_cta": "Conocer Argoyard",
+    "product_label": "Un producto de Argoyard",
+    "product_tagline": "Tu venta, de principio a fin, por WhatsApp.",
+    "product_description": "Cuenti es un asistente para negocios en Argentina que conecta presupuestos, contratos y facturación por ARCA desde WhatsApp, conservando los datos de cada venta entre etapas.",
+    "product_flow": "Etapas de una venta con Cuenti",
+    "steps": {
+      "quote": "Presupuesto",
+      "contract": "Contrato",
+      "invoice": "Factura"
+    },
+    "product_cta": "Consultar por Cuenti"
   }
 }
