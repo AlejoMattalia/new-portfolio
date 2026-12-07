@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { toast } from "sonner";
-import emailjs from "@emailjs/browser";
 import { useCustomTranslation } from "@/hooks/use-custom-translation";
 
 export const Contact = () => {
@@ -23,10 +22,13 @@ export const Contact = () => {
       email: "",
       phone: "",
       message: "",
+      website: "",
     },
     validationSchema: Yup.object({
-      name: Yup.string().required(t("contact_section.required")),
+      name: Yup.string().trim().max(100).required(t("contact_section.required")),
       email: Yup.string()
+        .trim()
+        .max(254)
         .email(t("contact_section.invalid_email"))
         .required(t("contact_section.required")),
       phone: Yup.string()
@@ -34,21 +36,23 @@ export const Contact = () => {
         .min(6, t("contact_section.invalid_phone"))
         .max(15, t("contact_section.invalid_phone"))
         .required(t("contact_section.required")),
-      message: Yup.string().required(t("contact_section.required")),
+      message: Yup.string().trim().max(5000).required(t("contact_section.required")),
     }),
     onSubmit: async (values) => {
       try {
-        await emailjs.send(
-          import.meta.env.VITE_EMAILJS_SERVICE_ID,
-          import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-          values,
-          import.meta.env.VITE_EMAILJS_PUBLIC_KEY
-        );
+        const response = await fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(values),
+        });
+        const result = await response.json();
+        if (!response.ok || result.success !== true) {
+          throw new Error("Contact submission failed");
+        }
 
         toast.success(t("contact_section.success"));
         resetForm();
-      } catch (error) {
-        console.log(error);
+      } catch {
         toast.error(t("contact_section.error"));
       }
     },
@@ -78,12 +82,23 @@ export const Contact = () => {
         className="w-full max-w-[600px] bg-white/40 dark:bg-zinc-900/20 backdrop-blur-sm border border-border rounded-3xl p-8 md:p-12 shadow-sm hover:shadow-xl transition-all duration-500"
       >
         <form className="flex flex-col gap-6 w-full" onSubmit={handleSubmit}>
+          <div className="hidden" aria-hidden="true">
+            <input
+              type="text"
+              name="website"
+              value={values.website}
+              onChange={handleChange}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+          </div>
 
           <div className="flex flex-col gap-1">
             <input
               type="text"
               placeholder={t("contact_section.name")}
               name="name"
+              maxLength={100}
               value={values.name}
               onChange={handleChange}
               onBlur={handleBlur}
@@ -103,6 +118,7 @@ export const Contact = () => {
                 type="email"
                 placeholder={t("contact_section.email")}
                 name="email"
+                maxLength={254}
                 value={values.email}
                 onChange={handleChange}
                 onBlur={handleBlur}
@@ -121,6 +137,7 @@ export const Contact = () => {
                 type="text"
                 placeholder={t("contact_section.phone")}
                 name="phone"
+                maxLength={15}
                 value={values.phone}
                 onChange={handleChange}
                 onBlur={handleBlur}
@@ -139,6 +156,7 @@ export const Contact = () => {
             <textarea
               placeholder={t("contact_section.message")}
               name="message"
+              maxLength={5000}
               value={values.message}
               onChange={handleChange}
               onBlur={handleBlur}
